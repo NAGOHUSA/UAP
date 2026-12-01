@@ -1,15 +1,30 @@
 {
   "trends": [
     {
-      "id": "The War Zone_0c7a3a80",
+      "id": "The War Zone_c4504674",
       "niche": "media_coverage",
-      "headline": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
-      "summary": "<p>The deployment of an IL-38 maritime patrol aircraft to search for the mothership is part of a larger Russian effort to protect its growing interests in Libya. </p>\n<p>The post <a href=\"https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report\">Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report</a>",
+      "headline": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
+      "summary": "<p>General Atomics has made history with the first air-to-air missile shot from a Collaborative Combat Aircraft-like drone's weapons bay.</p>\n<p>The post <a href=\"https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay\">YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
       "source": "The War Zone",
-      "source_url": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
-      "signal_strength": 0.85,
-      "velocity_score": 0.63,
-      "timestamp": "Sat, 28 Nov 2026 13:38:59 -0500",
+      "source_url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
+      "signal_strength": 0.92,
+      "velocity_score": 0.52,
+      "timestamp": "Mon, 30 Nov 2026 20:14:55 -0500",
+      "tags": [
+        "media_coverage",
+        "uap"
+      ]
+    },
+    {
+      "id": "The War Zone_8290c8c1",
+      "niche": "media_coverage",
+      "headline": "High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover",
+      "summary": "<p>Several new rotorcraft have been spotted ahead of Airshow China 2026, highlighting China’s interest in faster and increasingly autonomous vertical-lift aircraft.</p>\n<p>The post <a href=\"https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover\">High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover</a> appeared first on <a href=\"https:/",
+      "source": "The War Zone",
+      "source_url": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover",
+      "signal_strength": 0.8,
+      "velocity_score": 0.61,
+      "timestamp": "Mon, 30 Nov 2026 16:06:37 -0500",
       "tags": [
         "media_coverage",
         "uap"
@@ -22,8 +37,8 @@
       "summary": "an the human mind invite UFOs to appear? \n\nOn this edition of \"Reality Check,\" investigative journalist Ross Coulthart goes on the road to Barwon Heads in southern Victoria, Australia — an alleged UFO hotspot on the edge of Bass Strait — to put one of the most controversial ideas in ufology to the test: CE5, also known as neuromeditative signaling.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/scientist-investigating-ufo-contact-says-something-is-happening-reality-check-with-ross-coulthart/",
-      "signal_strength": 0.67,
-      "velocity_score": 0.8,
+      "signal_strength": 0.83,
+      "velocity_score": 0.71,
       "timestamp": "Sun, 29 Nov 2026 13:00:00 +0000",
       "tags": [
         "legislation",
@@ -37,8 +52,8 @@
       "summary": "Can the human mind invite UFOs to appear? \nn this edition of \"Reality Check,\" investigative journalist Ross Coulthart goes on the road to Barwon Heads in southern Victoria, Australia — an alleged UFO hotspot on the edge of Bass Strait — to put one of the most controversial ideas in ufology to the test: CE5, also known as neuromeditative signaling.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/former-air-force-member-describes-missing-time-and-a-ufo-encounter-reality-check-with-ross-coulthart/",
-      "signal_strength": 0.66,
-      "velocity_score": 0.78,
+      "signal_strength": 0.87,
+      "velocity_score": 0.71,
       "timestamp": "Tue, 24 Nov 2026 22:00:00 +0000",
       "tags": [
         "military_encounters",
@@ -52,8 +67,8 @@
       "summary": "In this special \"Reality Check\" Q&#038;A from Brazil, Ross Coulthart is joined by producer Rob Jones to discuss new witnesses and evidence emerging from their investigation into the Varginha UFO case, including accounts that suggest reported UFO activity stretched far beyond a single incident.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ross-coulthart-qa-trump-could-reveal-the-truth-about-ufos/",
-      "signal_strength": 0.89,
-      "velocity_score": 0.57,
+      "signal_strength": 0.76,
+      "velocity_score": 0.62,
       "timestamp": "Sun, 22 Nov 2026 16:00:00 +0000",
       "tags": [
         "legislation",
@@ -67,8 +82,8 @@
       "summary": "The UFO documents did include at least one unusual offering.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/space/ufo/ufo-videos-likely-birds-avi-loeb/",
-      "signal_strength": 0.95,
-      "velocity_score": 0.6,
+      "signal_strength": 0.94,
+      "velocity_score": 0.55,
       "timestamp": "Sat, 21 Nov 2026 05:38:47 +0000",
       "tags": [
         "media_coverage",
@@ -83,7 +98,7 @@
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/bizarre-ufo-like-halo-of-red-light-appears-over-small-italian-town-for-the-second-time-in-3-years",
       "signal_strength": 0.75,
-      "velocity_score": 0.42,
+      "velocity_score": 0.45,
       "timestamp": "Thu, 27 Nov 2025 12:02:27 +0000",
       "tags": [
         "media_coverage",
@@ -97,8 +112,8 @@
       "summary": "An eerie new video from ESA's Solar Orbiter shows a towering 'cyclone' of plasma exhibiting behaviors never seen before on our sun.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/the-sun/watch-eerie-ufos-and-a-solar-cyclone-take-shape-in-stunning-new-esa-video-of-the-sun",
-      "signal_strength": 0.78,
-      "velocity_score": 0.8,
+      "signal_strength": 0.84,
+      "velocity_score": 0.73,
       "timestamp": "Tue, 01 Apr 2025 17:31:25 +0000",
       "tags": [
         "media_coverage",
@@ -112,8 +127,8 @@
       "summary": "Are UFO sightings a 20th-century phenomena, or did people report seeing them earlier in history?",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/did-people-report-seeing-ufos-before-the-20th-century",
-      "signal_strength": 0.87,
-      "velocity_score": 0.54,
+      "signal_strength": 0.84,
+      "velocity_score": 0.5,
       "timestamp": "Thu, 16 Jan 2025 10:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -127,8 +142,8 @@
       "summary": "A recent satellite image captured the reemergence of a unique, UFO-like cloud, known as the \"Taieri Pet,\" which appears above New Zealand's South Island when conditions are just right.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/earth-from-space-bizarre-pet-cloud-reappears-above-its-favorite-spot-in-new-zealand",
-      "signal_strength": 0.82,
-      "velocity_score": 0.86,
+      "signal_strength": 0.79,
+      "velocity_score": 0.62,
       "timestamp": "Tue, 22 Oct 2024 07:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -142,8 +157,8 @@
       "summary": "Don't expect an alien invasion anytime soon.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/whats-the-best-evidence-weve-found-for-alien-life",
-      "signal_strength": 0.67,
-      "velocity_score": 0.47,
+      "signal_strength": 0.91,
+      "velocity_score": 0.62,
       "timestamp": "Sat, 28 Oct 2023 09:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -151,14 +166,14 @@
       ]
     }
   ],
-  "fetched_at": "2026-11-30T12:43:54.133234+00:00",
-  "total_count": 10,
+  "fetched_at": "2026-12-01T05:20:29.500112+00:00",
+  "total_count": 11,
   "topic": "UFO/UAP/NHI - Non-Human Intelligence",
   "insights": {
     "top_activity_niches": [
       {
         "niche": "media_coverage",
-        "count": 7
+        "count": 8
       },
       {
         "niche": "legislation",
@@ -170,16 +185,16 @@
       }
     ],
     "signal_strength_by_niche": {
-      "media_coverage": 0.81,
-      "legislation": 0.78,
-      "military_encounters": 0.66
+      "media_coverage": 0.85,
+      "legislation": 0.79,
+      "military_encounters": 0.87
     },
     "source_distribution": {
-      "The War Zone": 1,
+      "The War Zone": 2,
       "NewsNation": 4,
       "Live Science": 5
     },
-    "total_trends": 10,
+    "total_trends": 11,
     "niches_covered": [
       "legislation",
       "media_coverage",

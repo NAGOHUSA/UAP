@@ -1,30 +1,45 @@
 {
   "trends": [
     {
-      "id": "The War Zone_30264675",
+      "id": "The War Zone_064afbb1",
       "niche": "media_coverage",
-      "headline": "Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon",
-      "summary": "<p>The Collaborative Combat Aircraft released a Small Diameter Bomb against a ground target, adding a new strike capability as Boeing pushes the Ghost Bat toward operational service.</p>\n<p>The post <a href=\"https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon\">Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon</a> appeared first on <a href=\"https://www.t",
+      "headline": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
+      "summary": "<p>The FH-97 concept first appeared back in 2021, and its development appears to have been a winding road, but it is now flying along with other Chinese CCAs.</p>\n<p>The post <a href=\"https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft\">China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
       "source": "The War Zone",
-      "source_url": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon",
-      "signal_strength": 0.81,
-      "velocity_score": 0.61,
-      "timestamp": "Tue, 01 Dec 2026 13:29:25 -0500",
+      "source_url": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
+      "signal_strength": 0.92,
+      "velocity_score": 0.87,
+      "timestamp": "Wed, 02 Dec 2026 16:17:33 -0500",
       "tags": [
         "media_coverage",
         "uap"
       ]
     },
     {
-      "id": "The War Zone_c4504674",
+      "id": "NewsNation_8bab0166",
+      "niche": "disclosure",
+      "headline": "UAP materials that challenge biology? Congress wants answers",
+      "summary": "\"The level of detail is remarkable, and we're continuing to follow up on that,\" Burlison acknowledged.",
+      "source": "NewsNation",
+      "source_url": "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/",
+      "signal_strength": 0.94,
+      "velocity_score": 0.83,
+      "timestamp": "Thu, 03 Dec 2026 01:05:25 +0000",
+      "tags": [
+        "disclosure",
+        "uap"
+      ]
+    },
+    {
+      "id": "NewsNation_387e97f7",
       "niche": "media_coverage",
-      "headline": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
-      "summary": "<p>General Atomics has made history with the first air-to-air missile shot from a Collaborative Combat Aircraft-like drone's weapons bay.</p>\n<p>The post <a href=\"https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay\">YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "source": "The War Zone",
-      "source_url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
-      "signal_strength": 0.69,
-      "velocity_score": 0.85,
-      "timestamp": "Mon, 30 Nov 2026 20:14:55 -0500",
+      "headline": "Did aliens create humans? Ancient texts may hold clues | Unreported",
+      "summary": "Meagan Medick and Jason Martell discuss one of humanity's oldest questions: Where did we come from?",
+      "source": "NewsNation",
+      "source_url": "https://www.newsnationnow.com/podcasts-newsnation/unreported/did-aliens-create-humans-ancient-texts-may-hold-clues-unreported/",
+      "signal_strength": 0.7,
+      "velocity_score": 0.8,
+      "timestamp": "Wed, 02 Dec 2026 17:00:00 +0000",
       "tags": [
         "media_coverage",
         "uap"
@@ -37,8 +52,8 @@
       "summary": "Ross Coulthart sits down with White Hawk Psionics Steve Carnell, who says he has experienced mysterious \"golden orbs.\"",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/inside-the-golden-orb-phenomenon-can-humans-communicate-with-uaps-reality-check/",
-      "signal_strength": 0.76,
-      "velocity_score": 0.78,
+      "signal_strength": 0.67,
+      "velocity_score": 0.7,
       "timestamp": "Tue, 01 Dec 2026 22:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -52,39 +67,9 @@
       "summary": "an the human mind invite UFOs to appear? \n\nOn this edition of \"Reality Check,\" investigative journalist Ross Coulthart goes on the road to Barwon Heads in southern Victoria, Australia — an alleged UFO hotspot on the edge of Bass Strait — to put one of the most controversial ideas in ufology to the test: CE5, also known as neuromeditative signaling.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/scientist-investigating-ufo-contact-says-something-is-happening-reality-check-with-ross-coulthart/",
-      "signal_strength": 0.86,
-      "velocity_score": 0.88,
+      "signal_strength": 0.74,
+      "velocity_score": 0.51,
       "timestamp": "Sun, 29 Nov 2026 13:00:00 +0000",
-      "tags": [
-        "legislation",
-        "uap"
-      ]
-    },
-    {
-      "id": "NewsNation_8c4f720a",
-      "niche": "military_encounters",
-      "headline": "Former Air Force member describes missing time and a UFO encounter | Reality Check with Ross Coulthart",
-      "summary": "Can the human mind invite UFOs to appear? \nn this edition of \"Reality Check,\" investigative journalist Ross Coulthart goes on the road to Barwon Heads in southern Victoria, Australia — an alleged UFO hotspot on the edge of Bass Strait — to put one of the most controversial ideas in ufology to the test: CE5, also known as neuromeditative signaling.",
-      "source": "NewsNation",
-      "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/former-air-force-member-describes-missing-time-and-a-ufo-encounter-reality-check-with-ross-coulthart/",
-      "signal_strength": 0.85,
-      "velocity_score": 0.87,
-      "timestamp": "Tue, 24 Nov 2026 22:00:00 +0000",
-      "tags": [
-        "military_encounters",
-        "uap"
-      ]
-    },
-    {
-      "id": "NewsNation_04050c47",
-      "niche": "legislation",
-      "headline": "Ross Coulthart Q&A: Trump could reveal the truth about UFOs",
-      "summary": "In this special \"Reality Check\" Q&#038;A from Brazil, Ross Coulthart is joined by producer Rob Jones to discuss new witnesses and evidence emerging from their investigation into the Varginha UFO case, including accounts that suggest reported UFO activity stretched far beyond a single incident.",
-      "source": "NewsNation",
-      "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ross-coulthart-qa-trump-could-reveal-the-truth-about-ufos/",
-      "signal_strength": 0.92,
-      "velocity_score": 0.87,
-      "timestamp": "Sun, 22 Nov 2026 16:00:00 +0000",
       "tags": [
         "legislation",
         "uap"
@@ -98,7 +83,7 @@
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/bizarre-ufo-like-halo-of-red-light-appears-over-small-italian-town-for-the-second-time-in-3-years",
       "signal_strength": 0.75,
-      "velocity_score": 0.83,
+      "velocity_score": 0.43,
       "timestamp": "Thu, 27 Nov 2025 12:02:27 +0000",
       "tags": [
         "media_coverage",
@@ -112,8 +97,8 @@
       "summary": "An eerie new video from ESA's Solar Orbiter shows a towering 'cyclone' of plasma exhibiting behaviors never seen before on our sun.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/the-sun/watch-eerie-ufos-and-a-solar-cyclone-take-shape-in-stunning-new-esa-video-of-the-sun",
-      "signal_strength": 0.82,
-      "velocity_score": 0.52,
+      "signal_strength": 0.89,
+      "velocity_score": 0.68,
       "timestamp": "Tue, 01 Apr 2025 17:31:25 +0000",
       "tags": [
         "media_coverage",
@@ -127,8 +112,8 @@
       "summary": "Are UFO sightings a 20th-century phenomena, or did people report seeing them earlier in history?",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/did-people-report-seeing-ufos-before-the-20th-century",
-      "signal_strength": 0.83,
-      "velocity_score": 0.5,
+      "signal_strength": 0.84,
+      "velocity_score": 0.61,
       "timestamp": "Thu, 16 Jan 2025 10:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -142,8 +127,8 @@
       "summary": "A recent satellite image captured the reemergence of a unique, UFO-like cloud, known as the \"Taieri Pet,\" which appears above New Zealand's South Island when conditions are just right.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/earth-from-space-bizarre-pet-cloud-reappears-above-its-favorite-spot-in-new-zealand",
-      "signal_strength": 0.78,
-      "velocity_score": 0.54,
+      "signal_strength": 0.7,
+      "velocity_score": 0.4,
       "timestamp": "Tue, 22 Oct 2024 07:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -157,8 +142,8 @@
       "summary": "Don't expect an alien invasion anytime soon.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/whats-the-best-evidence-weve-found-for-alien-life",
-      "signal_strength": 0.83,
-      "velocity_score": 0.49,
+      "signal_strength": 0.7,
+      "velocity_score": 0.77,
       "timestamp": "Sat, 28 Oct 2023 09:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -166,8 +151,8 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-02T00:48:52.019966+00:00",
-  "total_count": 11,
+  "fetched_at": "2026-12-03T01:23:06.989847+00:00",
+  "total_count": 10,
   "topic": "UFO/UAP/NHI - Non-Human Intelligence",
   "insights": {
     "top_activity_niches": [
@@ -176,29 +161,29 @@
         "count": 8
       },
       {
-        "niche": "legislation",
-        "count": 2
+        "niche": "disclosure",
+        "count": 1
       },
       {
-        "niche": "military_encounters",
+        "niche": "legislation",
         "count": 1
       }
     ],
     "signal_strength_by_niche": {
-      "media_coverage": 0.78,
-      "legislation": 0.89,
-      "military_encounters": 0.85
+      "media_coverage": 0.77,
+      "disclosure": 0.94,
+      "legislation": 0.74
     },
     "source_distribution": {
-      "The War Zone": 2,
+      "The War Zone": 1,
       "NewsNation": 4,
       "Live Science": 5
     },
-    "total_trends": 11,
+    "total_trends": 10,
     "niches_covered": [
+      "disclosure",
       "legislation",
-      "media_coverage",
-      "military_encounters"
+      "media_coverage"
     ],
     "monitoring_keywords": [
       "ufo",

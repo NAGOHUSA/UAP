@@ -1,14 +1,59 @@
 {
   "trends": [
     {
+      "id": "The War Zone_80b6ce9f",
+      "niche": "media_coverage",
+      "headline": "China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters",
+      "summary": "<p>The super-hardened shelter design displayed at the Zhuhai Airshow reflects global trends and a worrisome gap with the United States.</p>\n<p>The post <a href=\"https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters\">China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters</a> appeared first on <a",
+      "source": "The War Zone",
+      "source_url": "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters",
+      "signal_strength": 0.67,
+      "velocity_score": 0.79,
+      "timestamp": "Fri, 11 Dec 2026 14:27:25 -0500",
+      "tags": [
+        "media_coverage",
+        "uap"
+      ]
+    },
+    {
+      "id": "The War Zone_246350e6",
+      "niche": "military_encounters",
+      "headline": "Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence",
+      "summary": "<p>The creation of the new fleet comes as the Navy waits on delayed Columbia class submarines and E-130J Phoenix II aircraft.</p>\n<p>The post <a href=\"https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence\">Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>",
+      "source": "The War Zone",
+      "source_url": "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
+      "signal_strength": 0.69,
+      "velocity_score": 0.86,
+      "timestamp": "Fri, 11 Dec 2026 11:53:55 -0500",
+      "tags": [
+        "military_encounters",
+        "uap"
+      ]
+    },
+    {
+      "id": "NewsNation_07679903",
+      "niche": "military_encounters",
+      "headline": "Newly released UFO files detail 'basketball-sized' object flying near Navy jets",
+      "summary": "The collection is housed on WAR.GOV/UFO, where previous releases have also been posted.",
+      "source": "NewsNation",
+      "source_url": "https://www.newsnationnow.com/space/ufo/pentagon-ninth-ufo-files/",
+      "signal_strength": 0.7,
+      "velocity_score": 0.64,
+      "timestamp": "Fri, 11 Dec 2026 15:54:29 +0000",
+      "tags": [
+        "military_encounters",
+        "uap"
+      ]
+    },
+    {
       "id": "NewsNation_4a03dc9b",
       "niche": "media_coverage",
       "headline": "UFO mystery may be bigger than aliens, Ross Coulthart says | Reality Check",
       "summary": "This week's \"Reality Check\" takes you back to the 24th annual Los Angeles Conscious Life Expo, where Ross Coulthart delivered a keynote speech.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/ufo-mystery-may-be-bigger-than-aliens-ross-coulthart-says-reality-check/",
-      "signal_strength": 0.9,
-      "velocity_score": 0.44,
+      "signal_strength": 0.74,
+      "velocity_score": 0.59,
       "timestamp": "Tue, 08 Dec 2026 22:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -22,8 +67,8 @@
       "summary": "Anthony Scaramucci recently ran into NewsNation special correspondent Ross Coulthart.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/space/ufo/anthony-scaramucci-ufo-request-white-house/",
-      "signal_strength": 0.92,
-      "velocity_score": 0.85,
+      "signal_strength": 0.95,
+      "velocity_score": 0.48,
       "timestamp": "Sun, 06 Dec 2026 13:00:00 +0000",
       "tags": [
         "disclosure",
@@ -37,8 +82,8 @@
       "summary": "Ross Coulthart shares a conversation he had with Anthony Scaramucci about UFO files and he reacts to newly reviewed JFK assassination records.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/jfk-the-cia-and-ufos-ross-coulthart-reacts-to-newly-reviewed-records-reality-check/",
-      "signal_strength": 0.84,
-      "velocity_score": 0.88,
+      "signal_strength": 0.74,
+      "velocity_score": 0.58,
       "timestamp": "Sun, 06 Dec 2026 13:00:00 +0000",
       "tags": [
         "legislation",
@@ -52,26 +97,11 @@
       "summary": "\"The level of detail is remarkable, and we're continuing to follow up on that,\" Burlison acknowledged.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/space/ufo/uap-materials-investigation-eric-burlison/",
-      "signal_strength": 0.8,
-      "velocity_score": 0.46,
+      "signal_strength": 0.66,
+      "velocity_score": 0.79,
       "timestamp": "Thu, 03 Dec 2026 01:05:25 +0000",
       "tags": [
         "disclosure",
-        "uap"
-      ]
-    },
-    {
-      "id": "NewsNation_387e97f7",
-      "niche": "media_coverage",
-      "headline": "Did aliens create humans? Ancient texts may hold clues | Unreported",
-      "summary": "Meagan Medick and Jason Martell discuss one of humanity's oldest questions: Where did we come from?",
-      "source": "NewsNation",
-      "source_url": "https://www.newsnationnow.com/podcasts-newsnation/unreported/did-aliens-create-humans-ancient-texts-may-hold-clues-unreported/",
-      "signal_strength": 0.91,
-      "velocity_score": 0.57,
-      "timestamp": "Wed, 02 Dec 2026 17:00:00 +0000",
-      "tags": [
-        "media_coverage",
         "uap"
       ]
     },
@@ -82,8 +112,8 @@
       "summary": "An eerie new photo shows a giant red ring shining above Possagno, near the Italian Alps. The eye-catching image is almost identical to one taken in the same town in early 2023.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/bizarre-ufo-like-halo-of-red-light-appears-over-small-italian-town-for-the-second-time-in-3-years",
-      "signal_strength": 0.82,
-      "velocity_score": 0.61,
+      "signal_strength": 0.78,
+      "velocity_score": 0.76,
       "timestamp": "Thu, 27 Nov 2025 12:02:27 +0000",
       "tags": [
         "media_coverage",
@@ -97,8 +127,8 @@
       "summary": "An eerie new video from ESA's Solar Orbiter shows a towering 'cyclone' of plasma exhibiting behaviors never seen before on our sun.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/the-sun/watch-eerie-ufos-and-a-solar-cyclone-take-shape-in-stunning-new-esa-video-of-the-sun",
-      "signal_strength": 0.74,
-      "velocity_score": 0.52,
+      "signal_strength": 0.75,
+      "velocity_score": 0.81,
       "timestamp": "Tue, 01 Apr 2025 17:31:25 +0000",
       "tags": [
         "media_coverage",
@@ -112,8 +142,8 @@
       "summary": "Are UFO sightings a 20th-century phenomena, or did people report seeing them earlier in history?",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/did-people-report-seeing-ufos-before-the-20th-century",
-      "signal_strength": 0.86,
-      "velocity_score": 0.79,
+      "signal_strength": 0.81,
+      "velocity_score": 0.84,
       "timestamp": "Thu, 16 Jan 2025 10:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -127,8 +157,8 @@
       "summary": "A recent satellite image captured the reemergence of a unique, UFO-like cloud, known as the \"Taieri Pet,\" which appears above New Zealand's South Island when conditions are just right.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/earth-from-space-bizarre-pet-cloud-reappears-above-its-favorite-spot-in-new-zealand",
-      "signal_strength": 0.74,
-      "velocity_score": 0.85,
+      "signal_strength": 0.92,
+      "velocity_score": 0.47,
       "timestamp": "Tue, 22 Oct 2024 07:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -142,8 +172,8 @@
       "summary": "Don't expect an alien invasion anytime soon.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/whats-the-best-evidence-weve-found-for-alien-life",
-      "signal_strength": 0.91,
-      "velocity_score": 0.63,
+      "signal_strength": 0.68,
+      "velocity_score": 0.82,
       "timestamp": "Sat, 28 Oct 2023 09:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -151,14 +181,18 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-11T07:23:43.300032+00:00",
-  "total_count": 10,
+  "fetched_at": "2026-12-12T02:01:06.186490+00:00",
+  "total_count": 12,
   "topic": "UFO/UAP/NHI - Non-Human Intelligence",
   "insights": {
     "top_activity_niches": [
       {
         "niche": "media_coverage",
         "count": 7
+      },
+      {
+        "niche": "military_encounters",
+        "count": 2
       },
       {
         "niche": "disclosure",
@@ -170,19 +204,22 @@
       }
     ],
     "signal_strength_by_niche": {
-      "media_coverage": 0.84,
-      "disclosure": 0.86,
-      "legislation": 0.84
+      "media_coverage": 0.76,
+      "military_encounters": 0.69,
+      "disclosure": 0.8,
+      "legislation": 0.74
     },
     "source_distribution": {
+      "The War Zone": 2,
       "NewsNation": 5,
       "Live Science": 5
     },
-    "total_trends": 10,
+    "total_trends": 12,
     "niches_covered": [
       "disclosure",
       "legislation",
-      "media_coverage"
+      "media_coverage",
+      "military_encounters"
     ],
     "monitoring_keywords": [
       "ufo",
@@ -202,7 +239,7 @@
   "metadata": {
     "version": "3.2",
     "status": "ACTIVE",
-    "sources_used": 2,
+    "sources_used": 3,
     "keywords_monitored": 45,
     "real_articles": true
   }

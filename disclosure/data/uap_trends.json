@@ -7,8 +7,8 @@
       "summary": "<p>The super-hardened shelter design displayed at the Zhuhai Airshow reflects global trends and a worrisome gap with the United States.</p>\n<p>The post <a href=\"https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters\">China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters</a> appeared first on <a",
       "source": "The War Zone",
       "source_url": "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters",
-      "signal_strength": 0.67,
-      "velocity_score": 0.61,
+      "signal_strength": 0.87,
+      "velocity_score": 0.89,
       "timestamp": "Fri, 11 Dec 2026 14:27:25 -0500",
       "tags": [
         "media_coverage",
@@ -22,8 +22,8 @@
       "summary": "<p>The creation of the new fleet comes as the Navy waits on delayed Columbia class submarines and E-130J Phoenix II aircraft.</p>\n<p>The post <a href=\"https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence\">Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>",
       "source": "The War Zone",
       "source_url": "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
-      "signal_strength": 0.94,
-      "velocity_score": 0.5,
+      "signal_strength": 0.9,
+      "velocity_score": 0.89,
       "timestamp": "Fri, 11 Dec 2026 11:53:55 -0500",
       "tags": [
         "military_encounters",
@@ -31,14 +31,14 @@
       ]
     },
     {
-      "id": "NewsNation_0a2729f0",
+      "id": "NewsNation_8773f342",
       "niche": "whistleblower",
-      "headline": "Jack Barber's bombshell UFO claims: Biological materials that levitate? | Reality Check",
+      "headline": "Jake Barber's bombshell UFO claims: Biological materials that levitate? | Reality Check",
       "summary": "Ross Coulthart examines extraordinary new allegations from UAP whistleblower Jake Barber about secret government research into potentially nonhuman biological materials.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/podcasts-newsnation/reality-check/jack-barbers-bombshell-ufo-claims-biological-materials-that-levitate-reality-check/",
-      "signal_strength": 0.67,
-      "velocity_score": 0.79,
+      "signal_strength": 0.86,
+      "velocity_score": 0.76,
       "timestamp": "Sun, 13 Dec 2026 13:00:00 +0000",
       "tags": [
         "whistleblower",
@@ -52,8 +52,8 @@
       "summary": "\"My hope is that the best is yet to come,” the Harvard University astrophysicist says.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/jesse-weber-live/future-ufo-file-drops-avi-loeb/",
-      "signal_strength": 0.78,
-      "velocity_score": 0.62,
+      "signal_strength": 0.66,
+      "velocity_score": 0.61,
       "timestamp": "Sat, 12 Dec 2026 05:41:35 +0000",
       "tags": [
         "media_coverage",
@@ -67,8 +67,8 @@
       "summary": "The narrative is contained in a March 2006 email included in the Pentagon's latest UFO files dump.",
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/politics/alien-body-seized-near-canada-robert-biby/",
-      "signal_strength": 0.91,
-      "velocity_score": 0.48,
+      "signal_strength": 0.74,
+      "velocity_score": 0.42,
       "timestamp": "Sat, 12 Dec 2026 02:21:30 +0000",
       "tags": [
         "media_coverage",
@@ -83,7 +83,7 @@
       "source": "NewsNation",
       "source_url": "https://www.newsnationnow.com/space/ufo/pentagon-ninth-ufo-files/",
       "signal_strength": 0.71,
-      "velocity_score": 0.56,
+      "velocity_score": 0.82,
       "timestamp": "Fri, 11 Dec 2026 15:54:29 +0000",
       "tags": [
         "military_encounters",
@@ -97,8 +97,8 @@
       "summary": "An eerie new photo shows a giant red ring shining above Possagno, near the Italian Alps. The eye-catching image is almost identical to one taken in the same town in early 2023.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/bizarre-ufo-like-halo-of-red-light-appears-over-small-italian-town-for-the-second-time-in-3-years",
-      "signal_strength": 0.77,
-      "velocity_score": 0.64,
+      "signal_strength": 0.79,
+      "velocity_score": 0.66,
       "timestamp": "Thu, 27 Nov 2025 12:02:27 +0000",
       "tags": [
         "media_coverage",
@@ -112,8 +112,8 @@
       "summary": "An eerie new video from ESA's Solar Orbiter shows a towering 'cyclone' of plasma exhibiting behaviors never seen before on our sun.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/the-sun/watch-eerie-ufos-and-a-solar-cyclone-take-shape-in-stunning-new-esa-video-of-the-sun",
-      "signal_strength": 0.7,
-      "velocity_score": 0.83,
+      "signal_strength": 0.94,
+      "velocity_score": 0.81,
       "timestamp": "Tue, 01 Apr 2025 17:31:25 +0000",
       "tags": [
         "media_coverage",
@@ -127,8 +127,8 @@
       "summary": "Are UFO sightings a 20th-century phenomena, or did people report seeing them earlier in history?",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/did-people-report-seeing-ufos-before-the-20th-century",
-      "signal_strength": 0.73,
-      "velocity_score": 0.45,
+      "signal_strength": 0.93,
+      "velocity_score": 0.52,
       "timestamp": "Thu, 16 Jan 2025 10:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -142,8 +142,8 @@
       "summary": "A recent satellite image captured the reemergence of a unique, UFO-like cloud, known as the \"Taieri Pet,\" which appears above New Zealand's South Island when conditions are just right.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/planet-earth/weather/earth-from-space-bizarre-pet-cloud-reappears-above-its-favorite-spot-in-new-zealand",
-      "signal_strength": 0.79,
-      "velocity_score": 0.85,
+      "signal_strength": 0.81,
+      "velocity_score": 0.41,
       "timestamp": "Tue, 22 Oct 2024 07:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -157,8 +157,8 @@
       "summary": "Don't expect an alien invasion anytime soon.",
       "source": "Live Science",
       "source_url": "https://www.livescience.com/space/extraterrestrial-life/whats-the-best-evidence-weve-found-for-alien-life",
-      "signal_strength": 0.87,
-      "velocity_score": 0.78,
+      "signal_strength": 0.73,
+      "velocity_score": 0.77,
       "timestamp": "Sat, 28 Oct 2023 09:00:00 +0000",
       "tags": [
         "media_coverage",
@@ -166,7 +166,7 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-14T00:22:22.925323+00:00",
+  "fetched_at": "2026-12-14T18:16:40.848479+00:00",
   "total_count": 11,
   "topic": "UFO/UAP/NHI - Non-Human Intelligence",
   "insights": {
@@ -185,9 +185,9 @@
       }
     ],
     "signal_strength_by_niche": {
-      "media_coverage": 0.78,
-      "military_encounters": 0.82,
-      "whistleblower": 0.67
+      "media_coverage": 0.81,
+      "military_encounters": 0.8,
+      "whistleblower": 0.86
     },
     "source_distribution": {
       "The War Zone": 2,
